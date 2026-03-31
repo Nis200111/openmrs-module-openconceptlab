@@ -38,6 +38,9 @@ import java.util.Locale;
 import java.util.Set;
 import java.util.concurrent.Callable;
 
+// TODO: OCLOMRS-1083: Implement logic to handle single concept JSON file imports.
+// This enhancement will extend the module to support individual concept files alongside ZIP collections.
+
 public class ImportServiceImpl implements ImportService {
 
 	DbSessionFactory sessionFactory;
